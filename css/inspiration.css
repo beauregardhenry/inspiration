@@ -1,0 +1,8 @@
+/* The inspiration list. Everything else comes from site.css, copied from www.withsasquatch.com. */
+.list { list-style: none; margin: 0 auto; padding: clamp(1.5rem, 4vw, 3rem) 0 clamp(4rem, 9vw, 7rem); }
+.entry { padding: 1.75rem 0; max-width: 50rem; }
+.entry + .entry { border-top: 1px solid #b4c7df; }
+.entry h2 { font-family: var(--sans); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; margin: 0 0 0.2rem; }
+.entry .by { font-family: var(--sans); font-size: 1.15rem; color: var(--stone); margin: 0 0 0.6rem; }
+.entry .about { max-width: var(--measure); margin: 0; }
+nav a[aria-current] { color: #fff; }
